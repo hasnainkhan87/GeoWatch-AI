@@ -1,0 +1,15 @@
+# Virtual environment and Python cache
+venv/
+__pycache__/
+*.pyc
+
+# Generated output images (recreated by running the scripts)
+data/side_by_side.png
+data/difference.png
+data/change_mask.png
+data/mask_preview.png
+data/highlighted.png
+
+# Editor and OS files
+.vscode/
+.DS_Store
